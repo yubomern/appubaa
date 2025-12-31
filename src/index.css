@@ -1,0 +1,95 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.nav a {
+  margin-right: 15px;
+  text-decoration: none;
+}
+
+button {
+  margin-left: 10px;
+}
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+/* GLOBAL */
+body {
+  background: radial-gradient(circle at top, #111827, #020617);
+  color: #fff;
+}
+
+/* CARD */
+.ui-card {
+  background: rgba(17, 24, 39, 0.9);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+  transition: all 0.35s ease;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* HOVER EFFECT */
+.ui-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 35px 80px rgba(0, 0, 0, 0.6);
+}
+
+/* IMAGE WRAPPER */
+.img-wrapper {
+  position: relative;
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+}
+
+/* RESPONSIVE IMAGE */
+.img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* 🔥 KEY */
+  transition: transform 0.4s ease;
+}
+
+/* IMAGE ZOOM ON HOVER */
+.ui-card:hover img {
+  transform: scale(1.1);
+}
+
+/* CARD TEXT */
+.card-title {
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.card-text {
+  font-size: 0.95rem;
+  color: #cbd5f5;
+}
+
+/* MOBILE FIX */
+@media (max-width: 576px) {
+  .img-wrapper {
+    height: 180px;
+  }
+}
+
